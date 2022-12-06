@@ -11,3 +11,6 @@ To add a group, click the '+' symbol next to 'Internal Testing'. To modify an ex
 
 ## Testing
 To perform testing, download the 'TestFlight' application on the iOS Apple App Store. Within the app, enter the invite send by the testing group invitation link. You should be able to download the 2048 app onto your iPhone through the TestFlight app and begin testing immediately!
+
+## Crash Reports
+All crash reports found within the TestFlight page in Apple's App Store Connect. Clicking on 'Crashes' under the 'Feedback' tab displays a variety of recent app crashes with their dates, builds, device models, and device iOS version. Many of these reports can be clicked on and redirected to Xcode, which displays the full crash report as well as the last line of code executed before the crash. This is very useful for debugging and can be used to find and resolve application crashes.
