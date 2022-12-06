@@ -1,7 +1,7 @@
 # Welcome to the iOSHapticTestPlatform wiki!
 
  - Project Setup
-	 - Mobile
+	 - Mobile App
 	 - Server
  - Testing
 	 - Xcode
