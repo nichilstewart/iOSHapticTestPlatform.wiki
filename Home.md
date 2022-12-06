@@ -1,12 +1,12 @@
 # Welcome to the iOSHapticTestPlatform wiki!
 
- - Project Setup
+## Project Setup
 	 - Mobile App
 	 - Server
- - Testing
+## Testing
 	 - Xcode
 	 - Github Actions
- - Apple Store Connect
+## Apple Store Connect
 	 - Xcode
 	 - TestFlight
 	 - App Store (Grace)
